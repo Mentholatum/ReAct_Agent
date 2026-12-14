@@ -58,7 +58,7 @@ project1_react_agent/
 ### 1. 安装依赖
 
 ```bash
-git clone https://github.com/<your-username>/project1_react_agent.git
+git clone https://github.com/Mentholatum/ReAct_Agent.git
 cd project1_react_agent
 
 python3 -m venv .venv
