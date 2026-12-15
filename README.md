@@ -59,7 +59,7 @@ project1_react_agent/
 
 ```bash
 git clone https://github.com/Mentholatum/ReAct_Agent.git
-cd project1_react_agent
+cd ReAct_Agent
 
 python3 -m venv .venv
 source .venv/bin/activate
